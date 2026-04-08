@@ -1,0 +1,14 @@
+fastapi[all]
+sqlmodel
+psycopg2-binary
+alembic
+pydantic-settings
+python-dotenv
+redis
+celery
+python-json-logger
+slowapi
+httpx
+pytest
+pytest-asyncio
+sqlalchemy-utils
